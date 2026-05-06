@@ -1,2 +1,0 @@
-# Proyecto-AB
-Cotidiano
